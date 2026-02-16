@@ -1,0 +1,70 @@
+{
+  "primitives": {
+    "null_value": null,
+    "true_value": true,
+    "false_value": false,
+    "integer_pos": 42,
+    "integer_neg": -17,
+    "integer_zero": 0,
+    "float_pos": 3.14159,
+    "float_neg": -0.005,
+    "float_exp_pos": 6.022e23,
+    "float_exp_neg": 1.6e-19,
+    "float_exp_upper": 2.998E8
+  },
+  "strings": {
+    "empty": "",
+    "simple": "hello world",
+    "escaped_quotes": "He said \"hello\"",
+    "escaped_backslash": "path\\to\\file",
+    "escaped_slash": "path/to/file",
+    "escaped_backspace": "a\u0008b",
+    "escaped_formfeed": "a\u000Cb",
+    "escaped_newline": "line1\nline2",
+    "escaped_carriage_return": "a\rb",
+    "escaped_tab": "a\tb",
+    "unicode_basic": "\u0048\u0065\u006c\u006c\u006f",
+    "unicode_emoji": "\u03b1\u03b2\u03b3",
+    "unicode_surrogate_pair": "\ud83d\ude00"
+  },
+  "arrays": {
+    "empty": [],
+    "numbers": [1, 2, 3, 4, 5],
+    "mixed_primitives": [true, false, null, 42, "text"],
+    "nested": [[1, 2], [3, 4], [5, 6]],
+    "deeply_nested": [[[[[1]]]]],
+    "single_element": [42]
+  },
+  "objects": {
+    "empty": {},
+    "simple": {"key": "value"},
+    "numeric_keys_allowed": {"0": "zero", "1": "one"},
+    "special_char_keys": {"key-with-dash": 1, "key_with_underscore": 2}
+  },
+  "nesting": {
+    "object_in_object": {"outer": {"inner": "value"}},
+    "array_in_object": {"items": [1, 2, 3]},
+    "object_in_array": [{"a": 1}, {"b": 2}],
+    "mixed_deep": {
+      "users": [
+        {"id": 1, "name": "Alice", "tags": ["admin", "user"]},
+        {"id": 2, "name": "Bob", "tags": ["user"]}
+      ],
+      "meta": {
+        "count": 2,
+        "page": 1,
+        "filters": {"active": true, "role": null}
+      }
+    }
+  },
+  "whitespace_test": {
+    "a":  1  ,
+    "b":2,
+    "c" : 3 
+  },
+  "stress_test": {
+    "large_number": 9007199254740991,
+    "long_string": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "many_items": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
+  }
+}
